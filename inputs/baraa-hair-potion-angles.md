@@ -2,7 +2,7 @@
 
 | angle | what it is + why it's relevant |
 | --- | --- |
-| something-else-besides-hormones | "Is there anything else besides hormones, waiting it out, and supplements to get my pre-pregnancy hair back?" She's never been offered a real alternative to waiting or swallowing a pill, so naming one lands as news, not another product pitch. |
+| something-else-besides-hormones | "Is there anything else besides hormones, waiting it out, and supplements to get my pre-pregnancy hair back?" Corrected framing (2026-08-07): she's solution-aware, not unaware solutions exist — the market is flooded with vitamins, oils, serums, and clinics, and she can't tell which one is real. The angle isn't "a solution exists," it's "here's the one that actually addresses the real cause." |
 | confinement-congestion-mechanism | The reframe: hormones are real and can't be stopped, but pantang keeps her scalp unwashed while it produces excess oil, and that congestion (not her hormones) is choking the new baby hairs. Agrees with her belief instead of fighting it. |
 | spark-husband-attention | She doesn't just want her hair back for herself, she wants to feel desirable again, to catch her husband looking at her the way he used to and hear him say something. Rooted in "buat tatapan suami" (for the husband's gaze) — the emotional payoff behind the physical fix. |
 | leave-on-vs-shampoo-format | Every anti-hairfall solution she's seen (shampoos, clinic washes) needs washing, the one thing confinement restricts. A leave-on oil is the only format that works inside the no-wash window. |

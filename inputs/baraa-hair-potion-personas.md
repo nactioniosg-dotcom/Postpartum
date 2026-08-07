@@ -2,7 +2,7 @@
 
 | name | age | gender | awareness stage | physical pain | emotional pain | desired outcome | objection |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| skeptical-first-timer | 29 | female | problem-aware, doesn't know a topical could help; has only tried prenatal/HSN vitamins and otherwise just waits it out | finds clumps of hair in the shower drain and on the pillow every morning, parting visibly widening | believes topicals are "BS" for postpartum hair and feels foolish for even looking, ashamed of how thin it looks in the mirror | proof that something besides hormones and waiting is actually within her control, and to feel attractive to her husband again, sparking his attention and compliments instead of him barely noticing her | "isn't this just hormonal? nothing external can fix that" |
+| skeptical-first-timer | 29 | female | solution-aware, knows a solution probably exists somewhere but is paralyzed by a flooded market of vitamins, oils, serums, and clinics and doesn't know which one is real; has only tried prenatal/HSN vitamins so far | finds clumps of hair in the shower drain and on the pillow every morning, parting visibly widening | overwhelmed and distrustful after seeing hundreds of products claim the same thing, ashamed of how thin it looks in the mirror | proof that one specific thing actually addresses the real cause, cutting through the noise, and to feel attractive to her husband again, sparking his attention and compliments instead of him barely noticing her | "everything online claims to work, why would this one be any different?" |
 | confinement-congestion-mum | 32 | female | problem-aware, mid-pantang, hasn't washed her hair in over a week | scalp feels heavy, itchy and greasy under a week of no washing, shedding worse than ever when she finally does wash | scared that skipping washing during confinement is making the shedding worse, guilty either way | a routine she can do without breaking pantang rules | "won't putting oil on an unwashed scalp make it worse?" |
 | tried-everything-rebuilder | 34 | female | solution-aware, has cycled through biotin, coconut oil, and one Yun Nam package | still sheds visibly at 7 months postpartum, hair noticeably thinner at the crown than pre-pregnancy | exhausted and distrustful after spending money with nothing to show for it | to stop shopping and finally see it hold | "I've tried oils before and they did nothing, why is this different" |
 | hijabi-scalp-sufferer | 27 | female | problem-aware, manages shedding under a hijab all day | scalp sweats and traps oil under the hijab, hair falls out when she finally lets it down at night | worried the hijab itself is making it worse, embarrassed to remove it in front of anyone | a scalp that feels fresh and light even after a full day covered | "will an oil make my scalp feel heavier and greasier under the hijab?" |
@@ -13,7 +13,10 @@
 
 - **skeptical-first-timer** is the persona the client specified directly (2026-08-07): SG
   postpartum mums, 1–8 months out, shedding hard, blaming hormones, skeptical of topicals,
-  only tried standard prenatal/HSN vitamins.
+  only tried standard prenatal/HSN vitamins. **Corrected (2026-08-07):** she reads as
+  solution-aware, not problem-aware — she knows solutions probably exist, she's just
+  paralyzed by a market flooded with everything and doesn't know what to trust or use. Lead
+  copy with cutting through the noise, not with "did you know a solution exists."
 - **Desire route (client, 2026-08-07):** her desired outcome runs through
   sexual/attractiveness, not just self-image in the mirror — she wants to spark her
   husband's attention again and hear him compliment her, not just "feel like herself."
