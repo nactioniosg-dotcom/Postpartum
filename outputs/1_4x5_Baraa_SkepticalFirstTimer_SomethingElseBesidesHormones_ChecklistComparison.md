@@ -4,47 +4,37 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hair Potion | skeptical-first-timer (solution-aware, overwhelmed by a flooded market) | something-else-besides-hormones | Comparison checklist: hook top, 4-row X/check comparison list, product + subline bottom | "Tried every postpartum hair fix on the internet and still shedding?" | "The one step postpartum mums keep missing." | "Hormones: real, not fixable" | "Supplements: never reach the scalp" | "Waiting it out: doesn't clear anything" | "Bara'a Hair Potion: clears what's blocking new hair" (emphasized) |
 
-**Model:** Higgsfield Nano Banana Pro (`nano_banana_pro`) · 2K · 4:5
-**References:** `inputs/media/product_cutout_front.png` (product), `inputs/media/brand/type_sheet.png` (font, marked FONT reference only)
+**Method (2026-08-07, superseding the original):** real HTML/CSS composition, screenshotted
+with Playwright at 1640x2050 (4:5). The product is the client's actual bottle photo
+(`inputs/media/Baraa_Bottle_White_FINAL.png`, background removed via Higgsfield to
+`inputs/media/product_cutout_transparent.png`) placed as a true image element, not
+AI-regenerated. Text is real HTML text in the brand's actual Google Fonts (Fraunces + Hanken
+Grotesk), not model-guessed letterforms.
+**Source:** `inputs/media/brand/ad_html/1_checklist.html` (+ shared tokens in `_shared.css`)
 
-## Prompt used (final, v2 — fixes v1's distorted product label)
+## Why this replaced the original
 
-```
-Task: Create 1 2K, 4:5 static image ad.
+The first version of this ad (and all others in this batch) was generated whole-cloth by
+Higgsfield Nano Banana Pro from a text prompt plus reference images. Two problems surfaced:
 
-Composition: Solid cream background (#F8F5EC). Top 22%: hook, centered. Middle 43%: 4 stacked
-comparison rows, left-aligned, full width minus 10% side margins, even vertical gaps. Bottom
-35%: the Bara'a Hair Potion bottle (reference product image), smaller scale, centered upright
-with a soft drop shadow, subline directly beneath it.
+1. **Wrong product photo.** The reference image came from the Shopify product page, which
+   turned out to show an outdated bottle design (wrapped cream label, lavender illustration,
+   colored logo). The client's real current bottle has no wrapped label — text and the logo
+   are printed directly on the glass in white ink. See the correction in
+   `inputs/baraa-hair-potion-research.md`.
+2. **Not a real composite.** Even with the right photo, the model repaints a bottle that
+   resembles the reference rather than placing the actual pixels, which is also why label
+   text kept garbling across the batch (see prior revision note below). And because every ad
+   leaned on the same model defaults (cream background, centered bottle, same font
+   treatment), the batch read as visually repetitive despite different copy/layout blocks.
 
-Text (sentence case unless noted):
-Hook: "Tried every postpartum hair fix on the internet and still shedding?"
-Row 1: "Hormones: real, not fixable"
-Row 2: "Supplements: never reach the scalp"
-Row 3: "Waiting it out: doesn't clear anything"
-Row 4 (emphasized): "Bara'a Hair Potion: clears what's blocking new hair"
-Subline: "The one step postpartum mums keep missing."
-Typography notes follow.
+Rebuilding as an HTML/CSS composite fixes both: the product is guaranteed to be the client's
+real photo, and every ad in this batch now has a genuinely distinct background, layout, and
+color treatment (see the other 6 records in this folder).
 
-Design: Hook in Fraunces font, weight 500, espresso (#342008), large, centered. Rows 1 to 3 in
-Hanken Grotesk font, weight 600, espresso-soft (#5C4D42), each with a small thin X icon to its
-left. Row 4 in Hanken Grotesk font, weight 700, white text, on a solid caramel (#9E6A3D)
-rounded rectangle background spanning the row, with a small white check icon to its left.
-Subline in Fraunces italic font, weight 400, caramel-deep (#7E5430), centered. Generous even
-margins, nothing crowded. The second reference image is a FONT reference only, showing
-Fraunces and Hanken Grotesk letterforms; do not place it in the ad, only copy the letterforms.
+## Revision history
 
-Constraints: Single image. The product bottle is the first reference image: copy it exactly,
-unchanged, at its real proportions, including its label artwork and every word of label text
-pixel-for-pixel as shown ("Bara'a", "HAIR POTION", "A Father's Secret", lavender illustration,
-"100 ml / 3.38 fl oz."). Do not regenerate, redraw, restyle, or invent any label text on the
-bottle. No logos beyond the product's own label. No URLs. Natural undistorted proportions.
-
-File name: 1_4x5_Baraa_SkepticalFirstTimer_SomethingElseBesidesHormones_ChecklistComparison_v2
-```
-
-## Revision note
-
-v1 rendered with distorted product label text ("A Bebur'A Genn", "300 ml"). v2 fixed by
-scaling the product down slightly and adding an explicit pixel-for-pixel label-text
-constraint. Kept as the final/only saved version.
+- v1 (Nano Banana Pro): distorted product label text ("A Bebur'A Genn", "300 ml").
+- v2 (Nano Banana Pro): fixed label via stronger constraints, but still on the wrong
+  (Shopify) bottle photo and still a repaint, not a real composite.
+- **v3 (current): rebuilt as a real HTML/CSS composite on the client's actual product photo.**

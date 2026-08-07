@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_shared.css">
+<style>
+body{ width:1640px; height:2050px; position:relative; background:#F1DCCB; overflow:hidden; }
+.statement{ position:absolute; top:220px; left:100px; width:1440px; font-family:'Fraunces',serif; font-weight:600; font-size:104px; line-height:1.18; color:var(--espresso); text-align:center; }
+.strike{ position:relative; display:inline-block; }
+.strike::after{ content:""; position:absolute; left:-4%; right:-4%; top:52%; height:6px; background:var(--caramel); transform:rotate(-2deg); }
+.correction{ position:absolute; top:-58px; left:6%; font-family:'Caveat',cursive; font-weight:700; font-size:52px; color:var(--caramel); white-space:nowrap; }
+.product{ position:absolute; top:820px; right:160px; width:560px; filter: drop-shadow(0 30px 40px rgba(52,32,8,0.22)); }
+.subline{ position:absolute; top:900px; left:110px; width:660px; font-family:'Fraunces',serif; font-style:italic; font-weight:400; font-size:40px; line-height:1.45; color:var(--caramel-deep); }
+.trust{ position:absolute; top:1780px; left:110px; font-family:'Hanken Grotesk',sans-serif; font-weight:700; font-size:26px; letter-spacing:0.08em; text-transform:uppercase; color:var(--espresso-soft); }
+</style></head>
+<body>
+  <div class="statement">My hair <span class="strike">controls<span class="correction">listens to</span></span><br>my confidence</div>
+  <img class="product" src="../../product_cutout_transparent.png">
+  <div class="subline">The Bara'a Hair Potion clears what's been calling the shots: a congested, damaged scalp.</div>
+  <div class="trust">11 plant oils &middot; zero fillers &middot; 90 day guarantee</div>
+</body></html>

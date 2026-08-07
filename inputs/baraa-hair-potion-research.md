@@ -19,8 +19,16 @@ supplement.
 
 ## Details
 
-- **Format:** 100ml glass dropper bottle, gold dropper cap, cream label, lavender sprig
-  motif.
+- **Format:** 100ml clear glass dropper bottle, gold dropper cap with white silicone bulb.
+  No wrapped label: "Bara'a" wordmark + leaf mark, "HAIR POTION", "A Father's Secret", "11
+  Sacred Oils, Zero Fillers", "100ML/ 3.38 FL OZ" are all printed directly on the glass in
+  white ink, so the pale gold oil shows through behind the text. No floral illustration.
+  Reference: `inputs/media/Baraa_Bottle_White_FINAL.png` (canonical hero shot, white
+  background) and `inputs/media/packaging_box_and_cloth.png` (bottle with retail box, "Thank
+  You" insert card, and folded cloth). **Correction (2026-08-07):** an earlier Shopify
+  product-page photo showed a wrapped cream label with a lavender motif and colored logo —
+  that photo is outdated/wrong and must not be used; the white-ink-on-glass version above is
+  the current real product.
 - **Ingredients (11 oils):** Moroccan argan oil, castor oil, black seed oil, curry leaf oil,
   jujube oil, rice oil, rosemary oil, lavender oil, peppermint oil, pomelo oil, coconut oil.
   Zero fillers.
