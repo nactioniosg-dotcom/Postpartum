@@ -9,8 +9,17 @@
 | failed-supplements-objection | She's already spent on biotin or HSN vitamins with nothing to show for it ("Tried a lot of products even supplements, once you stop it falls again"). This angle names that exact failure and explains why a scalp-applied oil reaches what a pill can't. |
 | drain-and-brush-proof | The physical, undeniable evidence she checks every day: how much hair is in the drain, on the brush, on the pillow. A before/after built on that daily ritual is proof she can verify herself, not a claim she has to trust. |
 | 90-day-risk-free | She's been burned before (fake bottles, no results, expensive clinic packages). The 90-day money-back guarantee removes the "what if this is another waste of money" objection outright. |
+| style-to-cover-thinness | "I have to style my hair certain ways to cover my thinness." For chemically-treated-thinning: buns, deep side parts, and clip-in extensions aren't hairstyles to her, they're a daily concealment routine built around avoiding embarrassment. Names the exhausting workaround so the product can replace it instead of adding to it. |
+| confidence-with-hair | The payoff angle for chemically-treated-thinning: not just fixing the hair, but no longer needing the styling armor to feel okay leaving the house. Wearing it down again, undone, is the proof point, not a vague "feel confident." |
 
 ## Notes
 
 - **something-else-besides-hormones** is the angle the client specified directly (2026-08-07)
   for the skeptical-first-timer persona.
+- **style-to-cover-thinness** and **confidence-with-hair** are the two angles the client
+  specified directly (2026-08-07) for the chemically-treated-thinning persona, desire route
+  avoid pain / avoid embarrassment / avoid insecurity.
+- **Client's follow-up phrasing (2026-08-07), same two angles, sharper:** "My hair controls
+  my confidence" (confidence-with-hair) and "I'm styling my hair to hide the damage"
+  (style-to-cover-thinness, "damage" not just "thinness" — ties directly to the chemical
+  cause). Used as the literal hook basis for ads 6 and 7.
